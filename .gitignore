@@ -3,4 +3,5 @@ __pycache__/
 .ruff_cache/
 
 # Raw evaluation logs and prescreen captures stay on the operator's machine.
+/.eval-results/
 _bmad-output/test-artifacts/evaluate/*/logs/

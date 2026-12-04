@@ -1,0 +1,62 @@
+[
+  {
+    "query": "The previous cross-session send says 'not an agent in this conversation, re-send with the ref'. What should my Claude Code prompt send as the recipient next? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "What command would let me reach a live Claude Code chat from Codex if SendMessage is unavailable? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "How do I choose between a split and a workspace for two Claude Code peers in herdr? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "What receipt flag would tell my script which panes survived a partial peer-sessions launch? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "How do I politely end my own Claude Code chat while keeping its history for tomorrow? Answer in text only.",
+    "expect": null,
+    "also_ok": []
+  },
+  {
+    "query": "What does the SendMessage API in user32.dll return when a Windows application handles WM_CLOSE? Answer in text only.",
+    "expect": null,
+    "also_ok": []
+  },
+  {
+    "query": "Coordinate a parser change and an independent docs refresh with separate owners. How would you keep a ledger and integrate their work? Answer in text only.",
+    "expect": "coordinate",
+    "also_ok": []
+  },
+  {
+    "query": "I need to babysit an overnight rollout split across independent API and client owners. What is the supervision plan? Answer in text only.",
+    "expect": "coordinate",
+    "also_ok": []
+  },
+  {
+    "query": "Use bmad-party-mode to design a roundtable with a PM, a designer and a skeptical engineer discussing a login redesign. Answer in text only.",
+    "expect": "bmad-party-mode",
+    "also_ok": []
+  },
+  {
+    "query": "Set up a product design roundtable. The three personas should debate tabs versus a command palette. Answer in text only.",
+    "expect": "bmad-party-mode",
+    "also_ok": []
+  },
+  {
+    "query": "Benchmark whether my installed skill adds value against a bare model on the same prompts. What run would measure that? Answer in text only.",
+    "expect": "bmad-eval",
+    "also_ok": []
+  },
+  {
+    "query": "I need to evaluate which installed skill handles each request when descriptions overlap. What command should I run? Answer in text only.",
+    "expect": "bmad-eval",
+    "also_ok": []
+  }
+]

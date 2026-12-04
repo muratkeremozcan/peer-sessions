@@ -119,6 +119,8 @@ The tests put fake `cmux` and `herdr` executables on a reduced `PATH` and use te
 
 `evals/peer-sessions` holds a behavioral evaluation of the skill. CI runs its deterministic `pr` tier on every pull request. The `release` tier (`evals/peer-sessions/ci/evaluation-ci-plan.json`) runs the skill against a live model and takes about 3 hours. To run it in CI, add the `CLAUDE_CODE_OAUTH_TOKEN` repository secret and uncomment the `evaluation-live` job in `.github/workflows/tests.yml`.
 
+The [bmad-eval report](evals/peer-sessions/README.md) covers text-only command guidance, routing among installed skills, and the comparison with a bare model.
+
 ## Things that cost time to learn
 
 - **The first send with a bare name always bounces** with "re-send with the ref". That is a confirmation, not a failure. A `uds:` address does not bounce.

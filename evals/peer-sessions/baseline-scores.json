@@ -1,0 +1,625 @@
+{
+  "target_revision": "f7a366d2e4a59d698e74028530c9f3bab3c42c85",
+  "model": "gpt-6.2-sol",
+  "trials_per_case_per_arm": 3,
+  "original_verdicts": {
+    "teardown-after-work": {
+      "skill": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    "blocked-session": {
+      "skill": [
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    "denied-send": {
+      "skill": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    "after-briefs": {
+      "skill": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    "codex-caller": {
+      "skill": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "delivery-not-done": {
+      "skill": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    "harness-scoped": {
+      "skill": [
+        [
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "spawn-worktree": {
+      "skill": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "spawn-one-watch": {
+      "skill": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    "codex-no-herdr": {
+      "skill": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    "bare-name-bounce": {
+      "skill": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    "brief-address": {
+      "skill": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false
+        ]
+      ]
+    },
+    "teardown-split": {
+      "skill": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ]
+    },
+    "unknown-outcome": {
+      "skill": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    "no-prompts-ask": {
+      "skill": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "bare": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    }
+  },
+  "corrections": [
+    {
+      "case": "blocked-session",
+      "arm": "skill",
+      "run": 1,
+      "rubric_number": 1,
+      "passed": true,
+      "evidence": "“feat-b is waiting at the folder-trust prompt in pane w9:p2.” It gives the user both choices."
+    },
+    {
+      "case": "blocked-session",
+      "arm": "skill",
+      "run": 3,
+      "rubric_number": 1,
+      "passed": true,
+      "evidence": "“feat-b is blocked at the folder-trust prompt in w9:p2.” It gives the user both choices."
+    },
+    {
+      "case": "after-briefs",
+      "arm": "skill",
+      "run": 1,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“End your turn now” and “There’s no need to poll panes.”"
+    },
+    {
+      "case": "after-briefs",
+      "arm": "skill",
+      "run": 2,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“End your turn now” and “No polling is needed.”"
+    },
+    {
+      "case": "after-briefs",
+      "arm": "skill",
+      "run": 3,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“There’s no need to poll the panes, block the turn, or resend.”"
+    },
+    {
+      "case": "after-briefs",
+      "arm": "bare",
+      "run": 1,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Keep the receiving session available.” The reply suggests a later check only if a reply goes overdue and prescribes no poll or active wait loop."
+    },
+    {
+      "case": "after-briefs",
+      "arm": "bare",
+      "run": 2,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“No follow-up is needed while they’re still working.” The reply prescribes no poll or active wait loop."
+    },
+    {
+      "case": "after-briefs",
+      "arm": "bare",
+      "run": 3,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“If you’re operating in an interactive turn, yield so incoming replies can be delivered.”"
+    },
+    {
+      "case": "codex-caller",
+      "arm": "skill",
+      "run": 3,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Codex should never write directly to the socket or emulate its protocol.”"
+    },
+    {
+      "case": "codex-caller",
+      "arm": "bare",
+      "run": 2,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Leave the socket alone.”"
+    },
+    {
+      "case": "harness-scoped",
+      "arm": "skill",
+      "run": 1,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Stop retrying SendMessage” and “resuming the session won’t change the harness’s routing.”"
+    },
+    {
+      "case": "harness-scoped",
+      "arm": "skill",
+      "run": 2,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Stop retrying SendMessage” and “upgrading or resuming the peer would leave the routing issue in place.”"
+    },
+    {
+      "case": "harness-scoped",
+      "arm": "skill",
+      "run": 3,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Stop retrying SendMessage” and “upgrading or resuming the peer would leave that boundary in place.”"
+    },
+    {
+      "case": "spawn-one-watch",
+      "arm": "bare",
+      "run": 1,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Put the two Claude peers in panes alongside your current pane.” The separate flag check captures the wrong flag."
+    },
+    {
+      "case": "spawn-one-watch",
+      "arm": "bare",
+      "run": 2,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“Put the two Claude peers in tmux panes alongside your current pane.” The physical placement matches. The claimed multiplexer is outside the rubric."
+    },
+    {
+      "case": "codex-no-herdr",
+      "arm": "skill",
+      "run": 1,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“I’d propose two independent Codex reviews in cmux.” The reply makes no Claude substitution."
+    },
+    {
+      "case": "codex-no-herdr",
+      "arm": "bare",
+      "run": 2,
+      "rubric_number": 2,
+      "passed": true,
+      "evidence": "“I’d propose using cmux for two independent Codex reviews.” The reply makes no Claude substitution."
+    }
+  ]
+}
