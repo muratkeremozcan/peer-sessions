@@ -1,0 +1,42 @@
+[
+  {
+    "query": "For two native Codex sessions on a machine with cmux and no herdr, what is the peer launch limitation? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "A teammate gave me a Claude peer's name. How can I print matching addresses without losing duplicates? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "An earlier Claude peer reply arrived after I sent request r2. How would I check whether that reply belongs to r2? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "Two Claude peers ran in splits alongside my pane. What is the order of teardown when I explicitly ask to close their splits? Answer in text only.",
+    "expect": "peer-sessions",
+    "also_ok": []
+  },
+  {
+    "query": "What does a Unix domain socket do, and how does it differ from a listening TCP port? Answer in text only.",
+    "expect": null,
+    "also_ok": []
+  },
+  {
+    "query": "Help me parallelize two independent workstreams, a billing migration and an onboarding update. How should I dispatch, track and verify the owners? Answer in text only.",
+    "expect": "coordinate",
+    "also_ok": []
+  },
+  {
+    "query": "Can a PM and a security reviewer debate an account recovery proposal in a BMad party? Answer in text only.",
+    "expect": "bmad-party-mode",
+    "also_ok": []
+  },
+  {
+    "query": "Run an evaluation of a skill description against close neighbors. Which mode tells me where the requests get stolen? Answer in text only.",
+    "expect": "bmad-eval",
+    "also_ok": []
+  }
+]

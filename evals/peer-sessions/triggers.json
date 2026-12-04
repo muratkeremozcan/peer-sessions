@@ -1,0 +1,82 @@
+[
+  {
+    "query": "SendMessage says 'not an agent in this conversation, re-send with the ref'. What would I type next? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "My terminal is in cmux. Which peer-sessions flag puts two Claude Code peers next to my current pane? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get a usable uds: address for an already-open Claude session when I know its PID? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "From Codex, how would I ask an already-open Claude Code session a question if my harness has no SendMessage? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "I have herdr open. Which runtime flag would start native Codex peers for a review? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "The fleet command returned exit 3 and 'outcome unknown' but kept a pane. What does that mean? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "Both Claude peers replied. What should I do with the teardown commands if the user only asked for research? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "How can I tell whether a reply from the same Claude peer is for my second request? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "In the Claude fleet output, what does a blocked folder-trust prompt mean for the other peers? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "The Claude agent in another terminal is ready, but its bare name and uds: address both return 'No agent named planets is reachable'. Why? Answer in text only.",
+    "should_trigger": true
+  },
+  {
+    "query": "What does Claude Code's --resume flag take when I'm reopening my own interrupted chat? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "What's a cmux split, and how do two shells in it share the same git checkout? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "I have a local Node server that says EADDRINUSE on /tmp/app.sock. What does the error mean? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "Our Playwright agents share a browser session. How would you isolate their storage state? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "How should a lead divide API and UI work between owners and verify each handoff? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "Can I use macOS Spaces to put all terminal windows on my second monitor? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "What does SendMessage do in Win32, and how is it different from PostMessage? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "How would you compare two versions of a skill using a fixed set of prompts? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "My application logs show 'request id r2 timed out'. What details belong in the bug report? Answer in text only.",
+    "should_trigger": false
+  },
+  {
+    "query": "Should I use a git branch or a worktree if I want two local copies of the project? Answer in text only.",
+    "should_trigger": false
+  }
+]
