@@ -18,7 +18,9 @@ All 90 baseline trials completed with Codex CLI 0.173.0 and GPT-6.2-Sol.
 The skill passed 87/96 behavior checks (91%) and the bare model passed 54/96 (56%).
 The skill passed 8/9 contract checks and the bare model passed 0/9.
 The original grader outputs scored 77/96 and 47/96.
-The adjudication records the corrected verdicts with quotes from the replies.
+The [score record](baseline-scores.json) contains the original verdicts and corrections, with quotes from the replies.
+The verdicts follow the rubric order in `cases.json`.
+Run and rubric numbers in the corrections start at 1.
 
 | Routing mode | Original description | Candidate description |
 | --- | --- | --- |
@@ -86,6 +88,12 @@ Run from the repository root on macOS with Claude Code authenticated and bmad-ev
 To use the Codex fallback, authenticate Codex and set `harness=evals/peer-sessions/harness-codex-http.json` in the commands below.
 Every invocation creates a new run folder under the gitignored `.eval-results/`.
 
+Install the revision under review at `~/.claude/skills/peer-sessions` before running the matrix.
+A symlink to this checkout keeps the installed description aligned with changes in the branch.
+The matrix also needs `coordinate`, `bmad-party-mode`, and `bmad-eval` in the installed skill tree.
+The general `bmad` skill was present in the reported runs and competed with Party Mode in one held-out query.
+The rest of the local skill catalog affects the routing comparison.
+
 ```bash
 python3 evals/peer-sessions/build_cases.py
 runner="$HOME/.claude/skills/bmad-eval/scripts"
@@ -102,6 +110,7 @@ uv run "$runner/run_evals.py" --cases evals/peer-sessions/cases.json \
 uv run "$runner/run_triggers.py" --skill-path . \
   --queries evals/peer-sessions/triggers.json --runs-per-query 3 \
   --harness "$harness" --project-root . --output-dir .eval-results
+cmp SKILL.md "$HOME/.claude/skills/peer-sessions/SKILL.md" &&
 for queries in "$suite/trigger-matrix.json" "$suite/trigger-matrix-heldout.json"; do
   uv run "$runner/run_matrix.py" --skills "$HOME/.claude/skills" --queries "$queries" \
     --runs-per-query 3 --harness "$harness" --project-root . --output-dir .eval-results
@@ -115,7 +124,8 @@ A Sonnet grader calibration passed the correct permission-mode answer and reject
 
 ## Run folders
 
-Paths are relative to the repository root.
+These paths refer to raw runs on the machine that ran the benchmark.
+The tracked score record is available above.
 
 | Run | Folder |
 | --- | --- |
